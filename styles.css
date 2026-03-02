@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
+
+.w {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./images/crash.png");
+  background-size: cover;
+}
+
+.a {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./images/kick.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.s {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./images/snare.png");
+  background-size: cover;
+}
+
+.d {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./images/tom1.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.j {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./images/tom2.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.k {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./images/tom3.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.l {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./images/tom4.png");
+  background-size: cover;
+  background-position: center;
+}
+body {
+  display: flex;
+  font-family: "Google Sans", sans-serif;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #8a7650;
+}
+.container {
+  width: auto;
+  border-radius: 10px;
+  padding: 20px;
+  color: #ece7d1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 40px;
+}
+.title {
+  font-size: 20px;
+}
+.drum:active {
+  transform: scale(1.1); /* Slightly enlarge the drum when clicked */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5); /* Optional: add a shadow effect */
+}
+.set {
+  display: flex;
+  flex-direction: row;
+}
+.active {
+  border: 2px solid #dbcea5;
+  transform: scale(1.1);
+}
+.drum {
+  width: 160px;
+  height: 160px;
+  margin: 0 10px;
+  color: #ece7d1;
+  font-size: 30px;
+  font-weight: 900;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+@media (max-width: 1200px) {
+  .container {
+    width: 90%;
+  }
+  .drum {
+    width: 100px;
+    height: 100px;
+  }
+  p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 900px) {
+  .drum {
+    width: 80px;
+    height: 80px;
+  }
+  p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 700px) {
+  .container {
+    width: 95%;
+  }
+  .drum {
+    width: 300px;
+    height: 100px;
+    margin: 10px 0;
+  }
+  .set {
+    flex-direction: column;
+  }
+}
